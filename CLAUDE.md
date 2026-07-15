@@ -25,6 +25,7 @@ Reviewed-by: junyong.uhm (<사용자가 전달한 확인 내용 메시지>)
 
 - 커밋 메시지 첫 줄(제목)은 항상 `[Phase#] 변경 사항 제목` 형식으로 작성한다.
 - 사용자의 명시적 승인 문구 없이 커밋하지 않는다.
+- **주의**: 이 `[Phase#]`는 **이 저장소 자체의 진행 단계(1부터 시작)**다. 워크스페이스 루트 `PLAN.md`의 전역 로드맵 Phase 번호(저장소를 가로지르는 조율용 번호)와는 다르니 혼동하지 않는다.
 
 ## 4. Skill / Agent
 - **`spec-reviewer`** 서브에이전트(`.claude/agents/spec-reviewer.md`): 구현이 `docs/FEATURES/08-data-monitor-tool.md`와 일치하는지 확인하는 read-only 감사 에이전트. **커밋 메시지 초안을 만들기 전에 반드시 호출**한다.
