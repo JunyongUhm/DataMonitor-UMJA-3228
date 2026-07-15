@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+out/
+x64/
+x86/
+Debug/
+Release/
+CMakeSettings.json
+CMakeUserPresets.json
+
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Test/Coverage
+*.log
+coverage/
+*.gcda
+*.gcno
+
+# Editor
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
